@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: animals -->
+  <Animals.label>पशु</Animals.label>
+  <!-- EN: Configure how the colony's tame animals should be treated. -->
+  <Animals.description>Lege fest, wie die gezähmten Tiere der Kolonie behandelt werden sollen.</Animals.description>
+  
+  <!-- EN: architect -->
+  <Architect.label>TODO</Architect.label>
+  <!-- EN: Designate where to build, farm, store items, and so on. -->
+  <Architect.description>TODO</Architect.description>
+  
+  <!-- EN: assign -->
+  <Assign.label>TODO</Assign.label>
+  <!-- EN: Assign behaviors to colonists like what they should wear, what drugs to take, or how to respond to enemies. -->
+  <Assign.description>TODO</Assign.description>
+  
+  <!-- EN: factions -->
+  <Factions.label>दल</Factions.label>
+  <!-- EN: Review the other factions on this world and their relationships. -->
+  <Factions.description>Überprüfe, wie dein aktueller Ruf bei den anderen Fraktionen ist.</Factions.description>
+  
+  <!-- EN: history -->
+  <History.label>इतिहास</History.label>
+  <!-- EN: Review historical records. -->
+  <History.description>Überprüfe die Aufzeichnungen über die Geschichte der Kolonie.</History.description>
+  
+  <!-- EN: inspect -->
+  <Inspect.label>TODO</Inspect.label>
+  
+  <!-- EN: menu -->
+  <Menu.label>मेनू</Menu.label>
+  <!-- EN: Change options, save, load, or quit the game. -->
+  <Menu.description>Lade, speichere, ändere die Einstellungen oder beende das Spiel.</Menu.description>
+  
+  <!-- EN: quests -->
+  <Quests.label>TODO</Quests.label>
+  <!-- EN: View available, active, and historical quests. -->
+  <Quests.description>TODO</Quests.description>
+  
+  <!-- EN: research -->
+  <Research.label>अनुसंधान</Research.label>
+  <!-- EN: Examine and decide on research projects. -->
+  <Research.description>Überprüfe die Forschungsmöglichkeiten bzw. lege die aktuelle Forschung fest.</Research.description>
+  
+  <!-- UNUSED -->
+  <Restrict.label>रोक</Restrict.label>
+  <Restrict.description>Beschränke, welche Art von Betätigung ein Kolonist über den Tag verteilt machen soll, und definiere, wo er sich aufhalten darf.</Restrict.description>
+  
+  <!-- EN: schedule -->
+  <Schedule.label>TODO</Schedule.label>
+  <!-- EN: Schedule colonists' activities to certain times of day, and set their allowed areas. -->
+  <Schedule.description>TODO</Schedule.description>
+  
+  <!-- EN: wildlife -->
+  <Wildlife.label>TODO</Wildlife.label>
+  <!-- EN: List wild animals in the area and designate them for hunting or taming. -->
+  <Wildlife.description>TODO</Wildlife.description>
+  
+  <!-- EN: work -->
+  <Work.label>काम</Work.label>
+  <!-- EN: Choose which colonist does what kinds of work, and in what order. -->
+  <Work.description>Lege fest, welcher Kolonist welche Arbeiten in welcher Reihenfolge machen soll.</Work.description>
+  
+  <!-- EN: world -->
+  <World.label>दुनिया</World.label>
+  <!-- EN: Examine the world map, form, and manage caravans. -->
+  <World.description>Wechsle zur Weltkarte.</World.description>
+  
+</LanguageData>
